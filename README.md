@@ -94,6 +94,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [3693-climbing-stairs-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3934-smallest-unique-subarray](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3934-smallest-unique-subarray) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Math
 |  |
 | ------- |
@@ -110,6 +111,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [2567-minimum-score-by-changing-two-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -194,6 +196,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1673-find-the-most-competitive-subsequence](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1673-find-the-most-competitive-subsequence) |
 | [2384-largest-palindromic-number](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2384-largest-palindromic-number) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -292,4 +295,5 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | ------- |
 | [0767-reorganize-string](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0767-reorganize-string) |
 | [1405-longest-happy-string](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1405-longest-happy-string) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 <!---LeetCode Topics End-->

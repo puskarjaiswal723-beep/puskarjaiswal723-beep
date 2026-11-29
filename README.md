@@ -134,6 +134,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0433-minimum-genetic-mutation](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0433-minimum-genetic-mutation) |
 | [0547-number-of-provinces](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0684-redundant-connection) |
+| [0685-redundant-connection-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0685-redundant-connection-ii) |
 | [0785-is-graph-bipartite](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0785-is-graph-bipartite) |
 ## Bidirectional Search
 |  |
@@ -224,6 +225,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0547-number-of-provinces](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0684-redundant-connection) |
+| [0685-redundant-connection-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0685-redundant-connection-ii) |
 | [0785-is-graph-bipartite](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0785-is-graph-bipartite) |
 | [1110-delete-nodes-and-return-forest](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1110-delete-nodes-and-return-forest) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1325-delete-leaves-with-a-given-value) |
@@ -232,12 +234,14 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | ------- |
 | [0547-number-of-provinces](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0684-redundant-connection) |
+| [0685-redundant-connection-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0685-redundant-connection-ii) |
 | [0785-is-graph-bipartite](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0785-is-graph-bipartite) |
 ## Graph Theory
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0684-redundant-connection) |
+| [0685-redundant-connection-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0685-redundant-connection-ii) |
 | [0785-is-graph-bipartite](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0785-is-graph-bipartite) |
 ## Graph Coloring
 |  |

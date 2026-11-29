@@ -236,6 +236,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0684-redundant-connection](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0685-redundant-connection-ii) |
 | [0785-is-graph-bipartite](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0785-is-graph-bipartite) |
+| [2076-process-restricted-friend-requests](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
 | ------- |
@@ -243,6 +244,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0684-redundant-connection](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0685-redundant-connection-ii) |
 | [0785-is-graph-bipartite](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0785-is-graph-bipartite) |
+| [2076-process-restricted-friend-requests](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Coloring
 |  |
 | ------- |

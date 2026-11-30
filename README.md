@@ -79,6 +79,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0934-shortest-bridge](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0934-shortest-bridge) |
 | [0946-validate-stack-sequences](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0946-validate-stack-sequences) |
+| [0994-rotting-oranges](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0994-rotting-oranges) |
 | [1110-delete-nodes-and-return-forest](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1110-delete-nodes-and-return-forest) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1673-find-the-most-competitive-subsequence) |
@@ -117,6 +118,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 |  |
 | ------- |
 | [0934-shortest-bridge](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0934-shortest-bridge) |
+| [0994-rotting-oranges](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0994-rotting-oranges) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i) |
 ## Hash Table
@@ -142,6 +144,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0785-is-graph-bipartite](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0785-is-graph-bipartite) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0934-shortest-bridge](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0934-shortest-bridge) |
+| [0994-rotting-oranges](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0994-rotting-oranges) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## Bidirectional Search
 |  |

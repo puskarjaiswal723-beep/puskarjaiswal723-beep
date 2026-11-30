@@ -125,6 +125,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0041-first-missing-positive](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0041-first-missing-positive) |
 | [0433-minimum-genetic-mutation](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0433-minimum-genetic-mutation) |
 | [0767-reorganize-string](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0767-reorganize-string) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1110-delete-nodes-and-return-forest](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1110-delete-nodes-and-return-forest) |
 | [2121-intervals-between-identical-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2121-intervals-between-identical-elements) |
 | [2384-largest-palindromic-number](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2384-largest-palindromic-number) |
@@ -138,6 +139,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0684-redundant-connection](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0685-redundant-connection-ii) |
 | [0785-is-graph-bipartite](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0785-is-graph-bipartite) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0934-shortest-bridge](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0934-shortest-bridge) |
 ## Bidirectional Search
 |  |
@@ -230,6 +232,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0684-redundant-connection](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0685-redundant-connection-ii) |
 | [0785-is-graph-bipartite](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0785-is-graph-bipartite) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0934-shortest-bridge](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0934-shortest-bridge) |
 | [1110-delete-nodes-and-return-forest](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1110-delete-nodes-and-return-forest) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1325-delete-leaves-with-a-given-value) |
@@ -263,6 +266,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0094-binary-tree-inorder-traversal](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0094-binary-tree-inorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0450-delete-node-in-a-bst) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1110-delete-nodes-and-return-forest](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1110-delete-nodes-and-return-forest) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Binary Tree
@@ -271,6 +275,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0094-binary-tree-inorder-traversal](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0094-binary-tree-inorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0450-delete-node-in-a-bst) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1110-delete-nodes-and-return-forest](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1110-delete-nodes-and-return-forest) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Recursion
@@ -281,10 +286,12 @@ I enjoy solving problems, building machine learning projects, and learning new t
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 ## Lowest Common Ancestor
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -314,4 +321,8 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0767-reorganize-string](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0767-reorganize-string) |
 | [1405-longest-happy-string](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1405-longest-happy-string) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## DP on Trees
+|  |
+| ------- |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 <!---LeetCode Topics End-->

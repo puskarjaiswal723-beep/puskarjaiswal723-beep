@@ -77,6 +77,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0377-combination-sum-iv](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0416-partition-equal-subset-sum) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0934-shortest-bridge](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0934-shortest-bridge) |
 | [0946-validate-stack-sequences](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0946-validate-stack-sequences) |
 | [1110-delete-nodes-and-return-forest](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1110-delete-nodes-and-return-forest) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -115,6 +116,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 ## Matrix
 |  |
 | ------- |
+| [0934-shortest-bridge](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0934-shortest-bridge) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i) |
 ## Hash Table
@@ -136,6 +138,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0684-redundant-connection](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0685-redundant-connection-ii) |
 | [0785-is-graph-bipartite](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0785-is-graph-bipartite) |
+| [0934-shortest-bridge](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0934-shortest-bridge) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -227,6 +230,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0684-redundant-connection](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0685-redundant-connection-ii) |
 | [0785-is-graph-bipartite](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0785-is-graph-bipartite) |
+| [0934-shortest-bridge](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0934-shortest-bridge) |
 | [1110-delete-nodes-and-return-forest](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1110-delete-nodes-and-return-forest) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Union-Find

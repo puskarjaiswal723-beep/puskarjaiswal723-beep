@@ -81,6 +81,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0946-validate-stack-sequences](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0946-validate-stack-sequences) |
 | [0994-rotting-oranges](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1110-delete-nodes-and-return-forest](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1110-delete-nodes-and-return-forest) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1673-find-the-most-competitive-subsequence) |
@@ -121,6 +122,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0934-shortest-bridge](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0934-shortest-bridge) |
 | [0994-rotting-oranges](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i) |
 ## Hash Table
@@ -148,6 +150,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0934-shortest-bridge](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0934-shortest-bridge) |
 | [0994-rotting-oranges](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1609-even-odd-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1609-even-odd-tree) |
 ## Bidirectional Search

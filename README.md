@@ -149,6 +149,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0994-rotting-oranges](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1020-number-of-enclaves) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1609-even-odd-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1609-even-odd-tree) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -281,6 +282,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1110-delete-nodes-and-return-forest](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1110-delete-nodes-and-return-forest) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1325-delete-leaves-with-a-given-value) |
+| [1609-even-odd-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1609-even-odd-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -291,6 +293,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1110-delete-nodes-and-return-forest](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1110-delete-nodes-and-return-forest) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1325-delete-leaves-with-a-given-value) |
+| [1609-even-odd-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1609-even-odd-tree) |
 ## Recursion
 |  |
 | ------- |

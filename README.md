@@ -96,6 +96,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [3364-minimum-positive-sum-subarray](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3693-climbing-stairs-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3693-climbing-stairs-ii) |
+| [3719-longest-balanced-subarray-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3719-longest-balanced-subarray-i) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3934-smallest-unique-subarray](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3934-smallest-unique-subarray) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -138,6 +139,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [2121-intervals-between-identical-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2121-intervals-between-identical-elements) |
 | [2384-largest-palindromic-number](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2384-largest-palindromic-number) |
 | [2615-sum-of-distances](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2615-sum-of-distances) |
+| [3719-longest-balanced-subarray-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3719-longest-balanced-subarray-i) |
 | [3934-smallest-unique-subarray](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3934-smallest-unique-subarray) |
 ## Breadth-First Search
 |  |
@@ -177,6 +179,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3719-longest-balanced-subarray-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3719-longest-balanced-subarray-i) |
 ## Queue
 |  |
 | ------- |
@@ -204,6 +207,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [2615-sum-of-distances](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2615-sum-of-distances) |
 | [3364-minimum-positive-sum-subarray](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3364-minimum-positive-sum-subarray) |
+| [3719-longest-balanced-subarray-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3719-longest-balanced-subarray-i) |
 ## Brainteaser
 |  |
 | ------- |
@@ -373,4 +377,8 @@ I enjoy solving problems, building machine learning projects, and learning new t
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1201-ugly-number-iii) |
+## Divide and Conquer
+|  |
+| ------- |
+| [3719-longest-balanced-subarray-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3719-longest-balanced-subarray-i) |
 <!---LeetCode Topics End-->

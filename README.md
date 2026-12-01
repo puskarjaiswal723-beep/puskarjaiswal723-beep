@@ -103,6 +103,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1201-ugly-number-iii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1201-ugly-number-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2396-strictly-palindromic-number](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2396-strictly-palindromic-number) |
 | [3360-stone-removal-game](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3360-stone-removal-game) |
@@ -317,6 +318,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 |  |
 | ------- |
 | [0450-delete-node-in-a-bst](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0450-delete-node-in-a-bst) |
+| [1201-ugly-number-iii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1201-ugly-number-iii) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [3934-smallest-unique-subarray](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3934-smallest-unique-subarray) |
 ## Counting
@@ -347,4 +349,28 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | ------- |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->

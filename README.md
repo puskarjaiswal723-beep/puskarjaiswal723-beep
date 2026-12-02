@@ -43,6 +43,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0767-reorganize-string](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0767-reorganize-string) |
 | [0926-flip-string-to-monotone-increasing](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0926-flip-string-to-monotone-increasing) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [1202-smallest-string-with-swaps](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1202-smallest-string-with-swaps) |
 | [1278-palindrome-partitioning-iii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1278-palindrome-partitioning-iii) |
 | [1405-longest-happy-string](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1405-longest-happy-string) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1653-minimum-deletions-to-make-string-balanced) |
@@ -83,6 +84,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1020-number-of-enclaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1110-delete-nodes-and-return-forest](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1110-delete-nodes-and-return-forest) |
+| [1202-smallest-string-with-swaps](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1202-smallest-string-with-swaps) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1673-find-the-most-competitive-subsequence) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
@@ -114,6 +116,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0767-reorganize-string](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0767-reorganize-string) |
+| [1202-smallest-string-with-swaps](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -136,6 +139,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1110-delete-nodes-and-return-forest](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1110-delete-nodes-and-return-forest) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1202-smallest-string-with-swaps](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1202-smallest-string-with-swaps) |
 | [2121-intervals-between-identical-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2121-intervals-between-identical-elements) |
 | [2384-largest-palindromic-number](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2384-largest-palindromic-number) |
 | [2615-sum-of-distances](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2615-sum-of-distances) |
@@ -155,6 +159,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1020-number-of-enclaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1202-smallest-string-with-swaps](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1202-smallest-string-with-swaps) |
 | [1609-even-odd-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1609-even-odd-tree) |
 ## Bidirectional Search
 |  |
@@ -254,6 +259,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1020-number-of-enclaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1020-number-of-enclaves) |
 | [1110-delete-nodes-and-return-forest](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1110-delete-nodes-and-return-forest) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1202-smallest-string-with-swaps](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1202-smallest-string-with-swaps) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Union-Find
 |  |
@@ -263,6 +269,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0685-redundant-connection-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0685-redundant-connection-ii) |
 | [0785-is-graph-bipartite](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1020-number-of-enclaves) |
+| [1202-smallest-string-with-swaps](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |

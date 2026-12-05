@@ -54,6 +54,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [2384-largest-palindromic-number](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2384-largest-palindromic-number) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
@@ -183,6 +184,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1673-find-the-most-competitive-subsequence) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Segment Tree
 |  |
 | ------- |
@@ -248,6 +250,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0946-validate-stack-sequences](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0946-validate-stack-sequences) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Depth-First Search
 |  |
 | ------- |

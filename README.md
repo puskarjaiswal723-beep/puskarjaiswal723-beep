@@ -83,6 +83,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0377-combination-sum-iv](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0416-partition-equal-subset-sum) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0554-brick-wall](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0554-brick-wall) |
 | [0934-shortest-bridge](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0934-shortest-bridge) |
 | [0946-validate-stack-sequences](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0946-validate-stack-sequences) |
 | [0994-rotting-oranges](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0994-rotting-oranges) |
@@ -140,6 +141,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | ------- |
 | [0041-first-missing-positive](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0041-first-missing-positive) |
 | [0433-minimum-genetic-mutation](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0433-minimum-genetic-mutation) |
+| [0554-brick-wall](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0554-brick-wall) |
 | [0767-reorganize-string](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0767-reorganize-string) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1110-delete-nodes-and-return-forest](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1110-delete-nodes-and-return-forest) |

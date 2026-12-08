@@ -96,6 +96,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [2121-intervals-between-identical-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2121-intervals-between-identical-elements) |
 | [2256-minimum-average-difference](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2256-minimum-average-difference) |
+| [2270-number-of-ways-to-split-array](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2270-number-of-ways-to-split-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [2615-sum-of-distances](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2615-sum-of-distances) |
@@ -220,6 +221,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2121-intervals-between-identical-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2121-intervals-between-identical-elements) |
 | [2256-minimum-average-difference](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2256-minimum-average-difference) |
+| [2270-number-of-ways-to-split-array](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2270-number-of-ways-to-split-array) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [2615-sum-of-distances](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2615-sum-of-distances) |
 | [3364-minimum-positive-sum-subarray](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3364-minimum-positive-sum-subarray) |

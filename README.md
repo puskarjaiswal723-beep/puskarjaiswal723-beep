@@ -282,6 +282,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1202-smallest-string-with-swaps](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1325-delete-leaves-with-a-given-value) |
+| [3249-count-the-number-of-good-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3249-count-the-number-of-good-nodes) |
 ## Union-Find
 |  |
 | ------- |
@@ -320,6 +321,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1609-even-odd-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1609-even-odd-tree) |
+| [3249-count-the-number-of-good-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3249-count-the-number-of-good-nodes) |
 ## Binary Tree
 |  |
 | ------- |

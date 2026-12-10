@@ -100,6 +100,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [2121-intervals-between-identical-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2121-intervals-between-identical-elements) |
 | [2256-minimum-average-difference](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2270-number-of-ways-to-split-array) |
+| [2295-replace-elements-in-an-array](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [2615-sum-of-distances](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2615-sum-of-distances) |
@@ -155,6 +156,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 | [2121-intervals-between-identical-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2121-intervals-between-identical-elements) |
+| [2295-replace-elements-in-an-array](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2295-replace-elements-in-an-array) |
 | [2384-largest-palindromic-number](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2384-largest-palindromic-number) |
 | [2615-sum-of-distances](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2615-sum-of-distances) |
 | [3719-longest-balanced-subarray-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3719-longest-balanced-subarray-i) |
@@ -267,6 +269,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | ------- |
 | [0946-validate-stack-sequences](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0946-validate-stack-sequences) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Depth-First Search

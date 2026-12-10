@@ -101,6 +101,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [2256-minimum-average-difference](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2270-number-of-ways-to-split-array) |
 | [2295-replace-elements-in-an-array](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2295-replace-elements-in-an-array) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [2615-sum-of-distances](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2615-sum-of-distances) |
@@ -129,6 +130,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0767-reorganize-string](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0767-reorganize-string) |
 | [1202-smallest-string-with-swaps](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1202-smallest-string-with-swaps) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -158,6 +160,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [2121-intervals-between-identical-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2121-intervals-between-identical-elements) |
 | [2295-replace-elements-in-an-array](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2295-replace-elements-in-an-array) |
 | [2384-largest-palindromic-number](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2384-largest-palindromic-number) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2615-sum-of-distances](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2615-sum-of-distances) |
 | [3719-longest-balanced-subarray-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3719-longest-balanced-subarray-i) |
 | [3934-smallest-unique-subarray](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3934-smallest-unique-subarray) |
@@ -248,6 +251,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1673-find-the-most-competitive-subsequence](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1673-find-the-most-competitive-subsequence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2384-largest-palindromic-number](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2384-largest-palindromic-number) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Knapsack Problem
@@ -366,6 +370,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | ------- |
 | [0450-delete-node-in-a-bst](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0450-delete-node-in-a-bst) |
 | [1201-ugly-number-iii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1201-ugly-number-iii) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [3934-smallest-unique-subarray](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3934-smallest-unique-subarray) |
 ## Counting

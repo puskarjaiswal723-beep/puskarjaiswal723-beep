@@ -153,6 +153,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1202-smallest-string-with-swaps](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1202-smallest-string-with-swaps) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 | [2121-intervals-between-identical-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2121-intervals-between-identical-elements) |
 | [2384-largest-palindromic-number](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2384-largest-palindromic-number) |
 | [2615-sum-of-distances](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2615-sum-of-distances) |
@@ -175,6 +176,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1202-smallest-string-with-swaps](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 | [1609-even-odd-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1609-even-odd-tree) |
 ## Bidirectional Search
 |  |
@@ -285,6 +287,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1325-delete-leaves-with-a-given-value) |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 | [3249-count-the-number-of-good-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3249-count-the-number-of-good-nodes) |
 ## Union-Find
 |  |
@@ -324,6 +327,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1325-delete-leaves-with-a-given-value) |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 | [1609-even-odd-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1609-even-odd-tree) |
 | [3249-count-the-number-of-good-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3249-count-the-number-of-good-nodes) |
 ## Binary Tree
@@ -389,6 +393,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | ------- |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 ## Combinatorics
 |  |
 | ------- |

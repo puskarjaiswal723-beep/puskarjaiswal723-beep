@@ -112,6 +112,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3693-climbing-stairs-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3693-climbing-stairs-ii) |
 | [3719-longest-balanced-subarray-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3719-longest-balanced-subarray-i) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3934-smallest-unique-subarray](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3934-smallest-unique-subarray) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -123,6 +124,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2396-strictly-palindromic-number](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2396-strictly-palindromic-number) |
 | [3360-stone-removal-game](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3360-stone-removal-game) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Sorting
 |  |
@@ -134,6 +136,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [2567-minimum-score-by-changing-two-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Matrix
 |  |
@@ -253,6 +256,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [2384-largest-palindromic-number](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2384-largest-palindromic-number) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Knapsack Problem
 |  |

@@ -50,6 +50,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1405-longest-happy-string](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1405-longest-happy-string) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [1745-palindrome-partitioning-iv](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1745-palindrome-partitioning-iv) |
+| [1844-replace-all-digits-with-characters](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2243-calculate-digit-sum-of-a-string) |

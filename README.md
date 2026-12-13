@@ -96,6 +96,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1110-delete-nodes-and-return-forest](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1110-delete-nodes-and-return-forest) |
 | [1202-smallest-string-with-swaps](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1202-smallest-string-with-swaps) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1584-min-cost-to-connect-all-points](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1584-min-cost-to-connect-all-points) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1673-find-the-most-competitive-subsequence) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [2121-intervals-between-identical-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2121-intervals-between-identical-elements) |
@@ -310,6 +311,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0785-is-graph-bipartite](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1202-smallest-string-with-swaps) |
+| [1584-min-cost-to-connect-all-points](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1584-min-cost-to-connect-all-points) |
 | [2076-process-restricted-friend-requests](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
@@ -319,6 +321,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0685-redundant-connection-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0685-redundant-connection-ii) |
 | [0785-is-graph-bipartite](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0785-is-graph-bipartite) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1584-min-cost-to-connect-all-points](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1584-min-cost-to-connect-all-points) |
 | [2076-process-restricted-friend-requests](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Coloring
 |  |
@@ -447,4 +450,20 @@ I enjoy solving problems, building machine learning projects, and learning new t
 |  |
 | ------- |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->

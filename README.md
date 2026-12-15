@@ -100,6 +100,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1584-min-cost-to-connect-all-points](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1584-min-cost-to-connect-all-points) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1673-find-the-most-competitive-subsequence) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
+| [1992-find-all-groups-of-farmland](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2121-intervals-between-identical-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2121-intervals-between-identical-elements) |
 | [2256-minimum-average-difference](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2256-minimum-average-difference) |
@@ -150,6 +151,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1020-number-of-enclaves](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
+| [1992-find-all-groups-of-farmland](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3239-minimum-number-of-flips-to-make-binary-grid-palindromic-i) |
 ## Hash Table
@@ -191,6 +193,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 | [1609-even-odd-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1609-even-odd-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1992-find-all-groups-of-farmland) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -304,6 +307,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1992-find-all-groups-of-farmland) |
 | [3249-count-the-number-of-good-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3249-count-the-number-of-good-nodes) |
 ## Union-Find
 |  |

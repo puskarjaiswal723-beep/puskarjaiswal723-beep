@@ -43,6 +43,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0474-ones-and-zeroes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0583-delete-operation-for-two-strings) |
+| [0677-map-sum-pairs](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0677-map-sum-pairs) |
 | [0767-reorganize-string](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0767-reorganize-string) |
 | [0926-flip-string-to-monotone-increasing](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0926-flip-string-to-monotone-increasing) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -166,6 +167,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0041-first-missing-positive](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0041-first-missing-positive) |
 | [0433-minimum-genetic-mutation](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0433-minimum-genetic-mutation) |
 | [0554-brick-wall](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0554-brick-wall) |
+| [0677-map-sum-pairs](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0677-map-sum-pairs) |
 | [0767-reorganize-string](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0767-reorganize-string) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1110-delete-nodes-and-return-forest](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1110-delete-nodes-and-return-forest) |
@@ -464,6 +466,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 ## Design
 |  |
 | ------- |
+| [0677-map-sum-pairs](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0677-map-sum-pairs) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 ## Minimum Spanning Tree
 |  |
@@ -481,4 +484,8 @@ I enjoy solving problems, building machine learning projects, and learning new t
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1584-min-cost-to-connect-all-points) |
+## Trie
+|  |
+| ------- |
+| [0677-map-sum-pairs](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0677-map-sum-pairs) |
 <!---LeetCode Topics End-->

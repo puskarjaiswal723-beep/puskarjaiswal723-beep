@@ -133,6 +133,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1201-ugly-number-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2396-strictly-palindromic-number](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2396-strictly-palindromic-number) |
@@ -190,6 +191,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | ------- |
 | [0433-minimum-genetic-mutation](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0433-minimum-genetic-mutation) |
 | [0547-number-of-provinces](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0685-redundant-connection-ii) |
 | [0785-is-graph-bipartite](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0785-is-graph-bipartite) |
@@ -294,6 +296,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 |  |
 | ------- |
 | [0476-number-complement](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0476-number-complement) |
+| [0672-bulb-switcher-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0672-bulb-switcher-ii) |
 ## Simulation
 |  |
 | ------- |
@@ -308,6 +311,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [0094-binary-tree-inorder-traversal](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0094-binary-tree-inorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0547-number-of-provinces](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0685-redundant-connection-ii) |
 | [0785-is-graph-bipartite](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/0785-is-graph-bipartite) |

@@ -207,6 +207,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 | [1609-even-odd-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1609-even-odd-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1992-find-all-groups-of-farmland) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -326,6 +327,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1325-delete-leaves-with-a-given-value](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1992-find-all-groups-of-farmland) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [3249-count-the-number-of-good-nodes](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/3249-count-the-number-of-good-nodes) |
 ## Union-Find
 |  |
@@ -348,6 +350,7 @@ I enjoy solving problems, building machine learning projects, and learning new t
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1584-min-cost-to-connect-all-points](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1584-min-cost-to-connect-all-points) |
 | [2076-process-restricted-friend-requests](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2076-process-restricted-friend-requests) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Graph Coloring
 |  |
 | ------- |
@@ -468,10 +471,12 @@ I enjoy solving problems, building machine learning projects, and learning new t
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/puskarjaiswal723-beep/puskarjaiswal723-beep/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Design
 |  |
 | ------- |
